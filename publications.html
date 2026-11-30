@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>publications | SMART-Nano Lab</title>
+  <meta name="description" content="Journal publications, manuscripts, patents, and conference presentations of Dr. Thang Q. Huynh and SMART-Nano Lab.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;700&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-inner">
+      <a class="navbar-brand" href="index.html">
+        <span class="brand-bold">SMART-Nano</span> <span class="brand-light">Lab</span>
+      </a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">about</a></li>
+        <li><a href="research.html">research</a></li>
+        <li><a class="active" href="publications.html">publications</a></li>
+        <li><a href="people.html">people</a></li>
+        <li><a href="resources.html">resources</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <div class="post-header">
+      <h1 class="post-title">publications</h1>
+      <p class="post-subtitle-muted">Peer-reviewed articles, submitted manuscripts, patents, and presentations in reverse chronological order.</p>
+    </div>
+
+    <div class="pub-legend">
+      <span><strong>&dagger;:</strong> Co-first author</span>
+      <span><strong>*:</strong> Corresponding author</span>
+      <span><span style="border-bottom: 1px dashed var(--accent-color);">Underline</span>: Thang Quoc Huynh</span>
+    </div>
+
+    <div class="pub-tabs" role="tablist" aria-label="Filter publications">
+      <button class="pub-tab active" type="button" data-filter="all">All</button>
+      <button class="pub-tab" type="button" data-filter="published">Published / Accepted (11)</button>
+      <button class="pub-tab" type="button" data-filter="under-review">Under Review (4)</button>
+      <button class="pub-tab" type="button" data-filter="in-prep">In Preparation (6)</button>
+      <button class="pub-tab" type="button" data-filter="books">Book Chapters (1)</button>
+      <button class="pub-tab" type="button" data-filter="patents">Patents (2)</button>
+      <button class="pub-tab" type="button" data-filter="presentations">Presentations (14)</button>
+    </div>
+
+    <div id="publications-root"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      &copy; Copyright 2026 SMART-Nano Lab &middot; Dr. Thang Q. Huynh.
+      Inspired by <a href="https://github.com/alshedivat/al-folio" target="_blank" rel="noopener">al-folio</a>.
+    </div>
+  </footer>
+
+  <script src="assets/js/site-data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
