@@ -46,12 +46,20 @@ window.SITE_DATA = {
       html: 'Perspective <em>"Boron Nitride Nanotubes for Drug Delivery: Toward Programmable Anisotropic Nanocarriers"</em> published in <a href="https://doi.org/10.1021/acsnanomed.6c00090" target="_blank" rel="noopener">ACS Nano Medicine</a> (2026) 1 (8): 1695–1705 and selected as a <strong>Front Cover</strong>!'
     },
     {
+      date: "Jun 26, 2026",
+      html: 'Korean patent application on boron nitride nanotube and poly(acrylic acid) nanomaterials and polymer composites published as <a href="https://doi.org/10.8080/1020240191098" target="_blank" rel="noopener">KR 10-2026-0098341 A</a>.'
+    },
+    {
       date: "Jun, 2026",
       html: 'Perspective <em>"Boron Nitride Nanotubes for Next-Generation Battery Systems"</em> published in <a href="https://doi.org/10.1039/d6eb00016a" target="_blank" rel="noopener">EES Batteries</a> 2 (2026), 828–834.'
     },
     {
       date: "Feb, 2026",
       html: 'Visited <strong>IFW Dresden</strong> (Germany) as Guest Scientist and gave an invited seminar at the <strong>POSTECH–IFW Thermoelectric Center Workshop</strong>.'
+    },
+    {
+      date: "Dec 26, 2025",
+      html: 'Korean patent application <em>Boron Nitride Nanotube Functionalization Method</em> published as <a href="https://doi.org/10.8080/1020240078764" target="_blank" rel="noopener">KR 10-2025-0177952 A</a>.'
     },
     {
       date: "Apr, 2025",
