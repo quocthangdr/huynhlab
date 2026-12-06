@@ -281,6 +281,9 @@
           html += '<div class="bib-body">';
           html += '<div class="bib-title">' + pt.title + "</div>";
           html += '<div class="bib-periodical">' + pt.status + "</div>";
+          if (pt.doi) {
+            html += '<div class="bib-links"><a class="bib-btn" href="https://doi.org/' + pt.doi + '" target="_blank" rel="noopener">DOI</a></div>';
+          }
           html += "</div></li>";
         });
         html += "</ol>";
