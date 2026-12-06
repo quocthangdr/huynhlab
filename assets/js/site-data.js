@@ -358,15 +358,17 @@ window.SITE_DATA = {
   patents: [
     {
       badge: "P02",
-      year: "2024",
-      title: "Method for Functionalizing Boron Nitride Nanotubes through Physical Adsorption of Poly(acrylic acid) and Enhancing the Thermal Conductivity of Polymer Composites",
-      status: "Korean patent application KR 10-2024-0191098. Pending."
+      year: "2026",
+      title: "Nanomaterial Comprising Boron Nitride Nanotubes and Poly(acrylic acid), Polymer Composite Comprising the Same, and Method for Preparing the Same",
+      status: "KR 10-2026-0098341 A",
+      doi: "10.8080/1020240191098"
     },
     {
       badge: "P01",
-      year: "Pending",
-      title: "Efficient Functionalization of Boron Nitride Nanotubes Using Diazonium Salts and Coupling Reactions",
-      status: "Korean patent application. Pending."
+      year: "2025",
+      title: "Boron Nitride Nanotube Functionalization Method",
+      status: "KR 10-2025-0177952 A",
+      doi: "10.8080/1020240078764"
     }
   ],
 
