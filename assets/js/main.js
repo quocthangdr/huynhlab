@@ -171,7 +171,7 @@
     container.innerHTML = html;
   }
 
-  // 6. Publications Page Renderer (Papers, Patents, Presentations + Interactive Filter & Toggles)
+  // 6. Publications Page Renderer (Papers, Patents, Presentations + Interactive Filter)
   function formatAuthors(authors) {
     return authors
       .map(function (name) {
@@ -181,19 +181,6 @@
         return name;
       })
       .join(", ");
-  }
-
-  function buildBibtex(pub, idx) {
-    const key = "huynh" + (pub.year.match(/\d{4}/) ? pub.year : "2026") + "_" + (idx + 1);
-    return (
-      "@article{" + key + ",\n" +
-      "  title   = {" + pub.title + "},\n" +
-      "  author  = {" + pub.authors.join(" and ") + "},\n" +
-      "  journal = {" + pub.journal + "},\n" +
-      "  year    = {" + (pub.year.match(/\d{4}/) ? pub.year : "2026") + "}" +
-      (pub.doi ? ",\n  doi     = {" + pub.doi.replace("https://doi.org/", "") + "}" : "") +
-      "\n}"
-    );
   }
 
   function renderPublications() {
@@ -220,11 +207,8 @@
 
           html += '<h2 class="pub-year-heading">' + yr + "</h2>";
           html += '<ol class="bibliography">';
-          items.forEach(function (pub, idx) {
+          items.forEach(function (pub) {
             const isMuted = pub.category !== "published";
-            const absId = "abs-" + pub.badge;
-            const bibId = "bib-" + pub.badge;
-            const bibTex = buildBibtex(pub, idx);
 
             html += '<li class="bib-item">';
             html += '<div class="bib-abbr"><span class="bib-badge' + (isMuted ? " is-muted" : "") + '">' + pub.badge + "</span></div>";
@@ -236,19 +220,9 @@
               html += '<span class="bib-note">&middot; ' + pub.note + "</span>";
             }
             html += "</div>";
-            html += '<div class="bib-links">';
-            if (pub.abstract) {
-              html += '<button class="bib-btn" type="button" data-toggle="' + absId + '">Abs</button>';
-            }
             if (pub.doi) {
-              html += '<a class="bib-btn" href="' + pub.doi + '" target="_blank" rel="noopener">DOI / HTML</a>';
+              html += '<div class="bib-links"><a class="bib-btn" href="' + pub.doi + '" target="_blank" rel="noopener">DOI</a></div>';
             }
-            html += '<button class="bib-btn" type="button" data-toggle="' + bibId + '">BibTeX</button>';
-            html += "</div>";
-            if (pub.abstract) {
-              html += '<div class="bib-hidden" id="' + absId + '">' + pub.abstract + "</div>";
-            }
-            html += '<div class="bib-hidden" id="' + bibId + '"><pre>' + bibTex + "</pre></div>";
             html += "</div></li>";
           });
           html += "</ol>";
@@ -306,13 +280,6 @@
 
       root.innerHTML = html;
 
-      // Bind Abs / BibTeX toggles
-      root.querySelectorAll("[data-toggle]").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const target = document.getElementById(btn.getAttribute("data-toggle"));
-          if (target) target.classList.toggle("open");
-        });
-      });
     }
 
     tabs.forEach(function (tab) {
