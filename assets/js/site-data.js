@@ -127,7 +127,7 @@ window.SITE_DATA = {
       journal: "Journal of Colloid And Interface Science",
       venueDetail: "729 (2027) 141858",
       note: "",
-      doi: "",
+      doi: "https://doi.org/10.1016/j.jcis.2026.141858",
       abstract: "Surface-directed nucleation of platinum nanostructures on boron nitride nanotubes mediated by ionic amphiphiles, overcoming the intrinsic chemical inertness of BNNT surfaces."
     },
     {
@@ -192,7 +192,7 @@ window.SITE_DATA = {
       journal: "Journal of Polymer Research",
       venueDetail: "32 (2025), 441",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1007/s10965-025-04674-9"
     },
     {
       badge: "005",
@@ -204,7 +204,7 @@ window.SITE_DATA = {
       journal: "Next Nanotechnology",
       venueDetail: "7 (2025), 100166",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1016/j.nxnano.2025.100166"
     },
     {
       badge: "004",
@@ -216,7 +216,7 @@ window.SITE_DATA = {
       journal: "Applied Surface Science",
       venueDetail: "682 (2025), 161749",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1016/j.apsusc.2024.161749"
     },
     {
       badge: "003",
@@ -228,7 +228,7 @@ window.SITE_DATA = {
       journal: "ACS Omega",
       venueDetail: "9 (2024), 31925–31932",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1021/acsomega.4c03606"
     },
     {
       badge: "002",
@@ -240,7 +240,7 @@ window.SITE_DATA = {
       journal: "Nanoscale Advances",
       venueDetail: "6 (2024), 3904–3910",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1039/D4NA00458B"
     },
     {
       badge: "001",
@@ -252,7 +252,7 @@ window.SITE_DATA = {
       journal: "ACS Sustainable Chemistry & Engineering",
       venueDetail: "9 (2021)",
       note: "",
-      doi: ""
+      doi: "https://doi.org/10.1021/acssuschemeng.1c01786"
     },
 
     // --- Under Review / In Revision ---
