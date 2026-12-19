@@ -30,6 +30,10 @@ window.SITE_DATA = {
       html: 'Article <em>"Overcoming Surface Inertness: Ionic Amphiphile-Directed Control of Pt Nucleation on Boron Nitride Nanotubes"</em> published in <strong>Journal of Colloid and Interface Science</strong> 729 (2027) 141858.'
     },
     {
+      date: "Dec 16, 2026",
+      html: 'Article <em>"Synergistic heterointerface engineering in binder-free hierarchical Ni(OH)2–Ni3S2 heterostructures for hybrid supercapacitors"</em> published online in <a href="https://doi.org/10.1016/j.cej.2026.185176" target="_blank" rel="noopener">Chemical Engineering Journal</a> 551 (2027), 185176 (accepted Dec 5, 2026).'
+    },
+    {
       date: "Dec, 2026",
       html: 'Delivered two oral presentations at <strong>MCARE 2026</strong> (Thailand).'
     },
@@ -100,6 +104,19 @@ window.SITE_DATA = {
 
   publications: [
     // --- Published & Accepted ---
+    {
+      badge: "012",
+      year: "2027",
+      category: "published",
+      stage: "Postdoc",
+      title: "Synergistic heterointerface engineering in binder-free hierarchical Ni(OH)2–Ni3S2 heterostructures for hybrid supercapacitors",
+      authors: ["Ponnaiah Sathish Kumar†", "Daeseop Choi†", "Eunsu Cho", "Jin-Kang Choi", "Kwang-Suk Oh", "Thang Quoc Huynh", "Rishikesh Kushawaha", "Young-Ki Kim*"],
+      journal: "Chemical Engineering Journal",
+      venueDetail: "551 (2027), 185176",
+      note: "",
+      doi: "https://doi.org/10.1016/j.cej.2026.185176",
+      abstract: "Binder-free hierarchical Ni(OH)2–Ni3S2 heterostructures on nickel foam improve charge transfer and ion diffusion for hybrid supercapacitors through intimate interfacial integration and electronic coupling."
+    },
     {
       badge: "011",
       year: "2027",
@@ -239,17 +256,6 @@ window.SITE_DATA = {
     },
 
     // --- Under Review / In Revision ---
-    {
-      badge: "UR4",
-      year: "Under Review",
-      category: "under-review",
-      stage: "Postdoc",
-      title: "Synergistic Phase-Boundary Engineering in Binder-Free Hierarchical Ni(OH)2-Ni3S2 Heterostructures for Hybrid Supercapacitors",
-      authors: ["Ponnaiah Sathish Kumar", "Daeseop Choi", "Eunsu Cho", "Jin-Kang Choi", "Kwang-Suk Oh", "Thang Quoc Huynh", "Rishikesh Kushawaha", "Young-Ki Kim*"],
-      journal: "Chemical Engineering Journal",
-      venueDetail: "In revision",
-      note: "In revision"
-    },
     {
       badge: "UR3",
       year: "Under Review",
