@@ -10,13 +10,13 @@ window.SITE_DATA = {
   piName: "Dr. Thang Q. Huynh",
   email: "quocthangdr@postech.ac.kr",
   office: "POSTECH RIST 3-3301",
-  cvUrl: "https://1drv.ms/w/c/999f8df1b8462cd5/IQByB-NpSweETJDP11YOCh2rAZJsRAjbaHD-Whhf_SISdVU?e=r1ok2F",
+  cvUrl: "https://1drv.ms/w/c/999f8df1b8462cd5/IQBLjHL3aUHDQY4_GUuTnqlnAV1fFLCrZG3jLqbc1IDbHwQ?e=O7ENbQ",
   mapUrl: "https://maps.google.com/?q=36.009462,129.324616",
 
   // Link mạng xã hội từ CV (mục nào để trống "" sẽ tự ẩn)
   socialLinks: {
     email: "mailto:quocthangdr@postech.ac.kr",
-    cv: "https://1drv.ms/w/c/999f8df1b8462cd5/IQByB-NpSweETJDP11YOCh2rAZJsRAjbaHD-Whhf_SISdVU?e=r1ok2F",
+    cv: "https://1drv.ms/w/c/999f8df1b8462cd5/IQBLjHL3aUHDQY4_GUuTnqlnAV1fFLCrZG3jLqbc1IDbHwQ?e=O7ENbQ",
     orcid: "https://orcid.org/0000-0001-5102-8140",
     linkedin: "https://www.linkedin.com/in/huynhquocthang",
     scholar: "",      // vd: "https://scholar.google.com/citations?user=..."
@@ -115,7 +115,7 @@ window.SITE_DATA = {
       venueDetail: "551 (2027), 185176",
       note: "",
       doi: "https://doi.org/10.1016/j.cej.2026.185176",
-      abstract: "Binder-free hierarchical Ni(OH)2–Ni3S2 heterostructures on nickel foam improve charge transfer and ion diffusion for hybrid supercapacitors through intimate interfacial integration and electronic coupling."
+      abstract: "Nickel hydroxide (Ni(OH)2) is a promising battery-type supercapacitor (SC) electrode with high theoretical capacitance. However, its poor electrical conductivity, limited electroactive sites, severe volume variation, and capacitance decay impede practical implementation. Although various composite/heterostructure strategies have been explored to unlock its full potential, they primarily target macroscopic morphological tuning or conductive-phase addition, leaving the intrinsic thermodynamic barrier of faradaic reactions largely unresolved. To address these challenges, we report a binder-free hydrothermal strategy to construct hierarchical Ni(OH)2–Ni3S2 heterostructures on nickel foam (NF). The key distinction of our design lies in synergistic heterointerface engineering, achieving intimate crystal-lattice integration and strong electronic coupling between interlocked Ni(OH)2 nanosheets and Ni3S2 nanoparticle-assembled microclusters. Crucially, this interfacial synergy induces pronounced charge redistribution, establishing a built-in electron highway that fundamentally lowers the thermodynamic reaction barrier, evidenced by a significantly low apparent activation energy (Ea = 18.13 kJ mol−1). Combined with the hierarchical porous 3D architecture facilitating rapid ion diffusion, this accelerated charge transfer overcomes the sluggish kinetics of battery-type materials. Consequently, the optimized electrode delivers a substantial specific capacitance of 1300 F g−1 (1 A/g) even at a high mass loading. Furthermore, the assembled quasi-solid-state asymmetric SC (QSS-ASC, Ni(OH)2–Ni3S2@NF||AC@NF) retains accelerated kinetics, reaching a competitive energy density of 45.3 Wh kg−1 at a power density of 800 W kg−1, with 81.7% capacitance retention and ~ 100% Coulombic efficiency after 7500 cycles at 8 A/g. Two serially connected QSS-ASCs also successfully power commercial LEDs and an electric motor for extended durations. Overall, this heterointerface-engineered electrode holds great promise for next-generation energy-storage systems."
     },
     {
       badge: "011",
@@ -128,7 +128,7 @@ window.SITE_DATA = {
       venueDetail: "729 (2027) 141858",
       note: "",
       doi: "https://doi.org/10.1016/j.jcis.2026.141858",
-      abstract: "Surface-directed nucleation of platinum nanostructures on boron nitride nanotubes mediated by ionic amphiphiles, overcoming the intrinsic chemical inertness of BNNT surfaces."
+      abstract: "Precise integration of metal nanoparticles with chemically inert nanomaterials remains a central challenge in hybrid nanostructure synthesis, as the lack of interfacial reactivity fundamentally limits surface-directed nucleation. In particular, boron nitride nanotubes (BNNTs)—despite their exceptional thermal stability and chemical robustness—exhibit weak interactions with metal precursors, which typically results in uncontrolled homogeneous nucleation in the bulk solution rather than selective growth on the nanotube surface. Here, we demonstrate a highly effective ionic amphiphile-directed nucleation strategy to achieve high-density, uniform growth of platinum (Pt) nanoparticles on BNNTs without destructive covalent functionalization. The introduction of an anionic amphiphile, sodium dodecyl sulfate (SDS), into a polyol reduction system fundamentally reprograms the liquid–solid interface. We elucidate a pivotal dual mechanism: the hydrophobic surfactant tails adsorb onto the BNNT surface to drive localized precursor accumulation via enhanced wetting, while the charged headgroups modulate the interfacial ionic environment. This synergistic modulation lowers the thermodynamic barrier for heterogeneous nucleation and effectively suppresses bulk homogeneous nucleation. Consequently, this strategy yields highly crystalline Pt nanoparticles with narrow size distributions and systematically tunable metal loading up to ~47 wt%. Ultimately, this work establishes a versatile design principle for functionalizing chemically inert surfaces, offering a robust pathway for constructing advanced metal–hybrid architectures where conventional deposition strategies fail."
     },
     {
       badge: "010",
@@ -138,10 +138,10 @@ window.SITE_DATA = {
       title: "Coordination-Regulated Fluorescence Turn-On Zn2+ Sensing by a Salen-Pyrene Functional Copolymer",
       authors: ["Thang Quoc Huynh*"],
       journal: "Journal of Photochemistry and Photobiology A: Chemistry",
-      venueDetail: "(Accepted)",
+      venueDetail: "Article 117777 (Accepted)",
       note: "Accepted",
-      doi: "",
-      abstract: "Coordination-regulated fluorescence turn-on sensing of Zn2+ ions enabled by a salen-pyrene functional copolymer."
+      doi: "https://doi.org/10.1016/j.jphotochem.2026.117777",
+      abstract: "A salen-pyrene functional copolymer was synthesized and evaluated as a fluorescence turn-on probe for Zn²⁺ detection. The copolymer was prepared by free-radical copolymerization of a salen-pyrene-containing vinyl monomer with methyl acrylate, providing a processable macromolecular scaffold bearing pendant coordinationactive fluorophores. Structural characterization by ¹H NMR spectroscopy, gel permeation chromatography, UVvis absorption spectroscopy, FTIR spectroscopy, and thermal analysis was consistent with the formation of the copolymer and retention of the salen-type binding motif. In THF/H₂O (9:1, v/v), the copolymer showed a pronounced fluorescence enhancement toward Zn²⁺ compared with the other metal ions examined. Fluorescence titration and Job-plot analysis supported a 1:1 Zn²⁺/salen binding model, and nonlinear fitting using a 1:1 binding equation gave an apparent association constant of Kₐ = 5.0 × 10⁶ × M⁻¹ (Kᴅ = 0.20 μM; logK = 6.70) under the tested conditions. The probe exhibited a rapid response within approximately 20 s and a detection limit of 57.66 nM, corresponding to 3.77 ppb Zn²⁺. The fluorescence response was most stable in the pH 6–9 range and could be modulated by EDTA, supporting a reversible coordination-regulated turn-on mechanism. These results identify salen-containing fluorescent copolymers as a useful molecular design platform for Zn²⁺ detection, while broader real-sample validation and long-term operational studies are necessary for practical sensing applications."
     },
     {
       badge: "009",
@@ -154,7 +154,7 @@ window.SITE_DATA = {
       venueDetail: "(2026) 1 (8): 1695–1705",
       note: "Selected as a Front Cover",
       doi: "https://doi.org/10.1021/acsnanomed.6c00090",
-      abstract: "Perspective reframing boron nitride nanotubes (BNNTs) as programmable anisotropic delivery platforms in which geometry, surface chemistry, polar B-N bonding, and biointerface interactions are co-designed for nanomedicine."
+      abstract: "Boron nitride nanotubes (BNNTs) have long been recognized as structurally robust, chemically inert, and electronically insulating one-dimensional nanomaterials, yet their role in drug delivery remains limited compared with carbon-based and spherical nanocarriers. This Perspective proposes that the underdevelopment of BNNTs in nanomedicine is not solely caused by intrinsic material limitations but also by a persistent conceptual mismatch in how these materials have been evaluated. BNNTs have often been judged using design paradigms developed for isotropic nanoparticles or electronically active carbon nanomaterials, which can obscure the opportunities created by their anisotropic geometry, polar B−N bonding framework, and tunable interfacial interactions. Here, BNNTs are reframed as programmable anisotropic delivery platforms in which geometry, surface chemistry, and interaction physics should be codesigned rather than optimized separately. Particular attention is given to three connected requirements for translation: rigorous material quality control, tunable BNNT−cargo and BNNT−biointerface interactions, and systematic evaluation of long-term biological fate, including degradation, organ accumulation, and clearance. By defining these requirements as experimentally actionable design principles, this Perspective aims to provide a clearer roadmap for future BNNT-based drug delivery studies and to distinguish established evidence from forward-looking opportunities in this emerging field."
     },
     {
       badge: "008",
@@ -167,7 +167,7 @@ window.SITE_DATA = {
       venueDetail: "6 (2026), e70359",
       note: "",
       doi: "https://doi.org/10.1002/smsc.70359",
-      abstract: "Theory-guided low-speed centrifugation strategy enabling scalable separation and high-purity boron nitride nanotubes while preserving structural integrity."
+      abstract: "Boron nitride nanotubes (BNNTs) are promising building blocks for next-generation technologies, yet synthesis-derived impurities and structural damage from conventional purification methods (e.g., harsh acid treatments, high-speed centrifugation) hinder their practical applications. Here, we report a theory-guided low-speed centrifugation strategy for high-purity BNNT enrichment without detectable structural damage. Leveraging fundamental sedimentation principles, this approach capitalizes on the distinct sedimentation contrast between compact impurities and high-aspect-ratio BNNTs. This mechanism enables highly selective separation, where impurities sediment rapidly while BNNTs remain suspended. Comprehensive experimental validations confirm that estimated BNNT purity approaching 95% is achievable, providing a favorable purity–recovery balance while preserving nanotube morphology and dispersibility under the tested conditions. The strategy exhibits versatility across tested surfactant systems in environmentally benign aqueous media, eliminating the need for strong acids or organic solvents while maintaining compatibility with ionic and nonionic stabilizers. Importantly, the purified BNNT dispersions retain their capacity for Onsagertype anisotropic assembly to form uniformly aligned architectures during subsequent gravity filtration. This offers direct opportunities for advanced anisotropic applications, including thermal management, mechanical reinforcement, and directional transport. By unifying sedimentation theory with practical processing, this work establishes low-speed centrifugation as a viable and sustainable strategy for high-aspect-ratio one-dimensional nanomaterials."
     },
     {
       badge: "007",
@@ -180,7 +180,7 @@ window.SITE_DATA = {
       venueDetail: "2 (2026), 828–834",
       note: "",
       doi: "https://doi.org/10.1039/d6eb00016a",
-      abstract: "Perspective examining BNNTs as electrically insulating yet thermally conductive 1D interfacial regulators capable of stabilizing electrochemical interfaces under coupled ionic, mechanical, and thermal fields in next-generation batteries."
+      abstract: "Despite possessing an exceptional combination of electrical insulation, ultrahigh thermal conductivity, and mechanical stiffness, boron nitride nanotubes (BNNTs) have remained largely peripheral to battery research. To date, only a limited number of studies have demonstrated BNNT integration in electrochemical systems, often treating them as passive fillers rather than functional components. Here, we argue that this narrow view obscures the true potential of BNNTs. Owing to their one-dimensional geometry and intrinsically polarized B–N lattice, BNNTs operate as active interfacial regulators capable of directing ion transport, redistributing mechanical stress, and homogenizing thermal gradients. By reframing BNNTs as architectural elements that stabilize electrochemical interfaces under coupled ionic, mechanical, and thermal fields, this work establishes a new design paradigm for robust and safe nextgeneration energy storage systems."
     },
     {
       badge: "006",
@@ -192,7 +192,8 @@ window.SITE_DATA = {
       journal: "Journal of Polymer Research",
       venueDetail: "32 (2025), 441",
       note: "",
-      doi: "https://doi.org/10.1007/s10965-025-04674-9"
+      doi: "https://doi.org/10.1007/s10965-025-04674-9",
+      abstract: "Polystyrene (PS), a widely used thermoplastic, is valued for its excellent mechanical strength and chemical stability. However, its limited functionality restricts its performance in advanced applications. In this study, a novel and efficient strategy for the direct chemical modification of polystyrene through an enhanced Gomberg-Bachmann-type arylation reaction is presented. Unlike traditional approaches, this method operates under UV light without the need for photosensitizers or metal-based catalysts, offering a cleaner and more sustainable route to polymer functionalization. The reaction proceeds via in situ generation of aryl radicals from aryl diazonium salts in the presence of pyridine, which subsequently attacks the polystyrene backbone to form arylated derivatives. This metal-free, photoinitiated process not only simplifies the reaction conditions but also opens new avenues for tuning the surface properties and chemical reactivity of polystyrene for use in coatings, sensors, and advanced material interfaces."
     },
     {
       badge: "005",
@@ -204,7 +205,8 @@ window.SITE_DATA = {
       journal: "Next Nanotechnology",
       venueDetail: "7 (2025), 100166",
       note: "",
-      doi: "https://doi.org/10.1016/j.nxnano.2025.100166"
+      doi: "https://doi.org/10.1016/j.nxnano.2025.100166",
+      abstract: "Boron nitride nanotubes (BNNT) have garnered significant attention recently due to their unique properties, such as high thermal conductivity, excellent mechanical strength, neutron shielding capacity, and chemical stability. However, their inherent hydrophobic nature and poor solubility in most solvents hinder their widespread application in various fields. Covalent functionalization of BNNT offers a promising solution to enhance their dispersibility, tailor their properties, and enable their integration into diverse applications. This work examines advancements in covalent functionalization strategies to improve BNNT dispersibility and broaden their applicability. Key aspects explored include identifying effective functionalization methods, understanding their impact on BNNT structure, and evaluating current challenges. Various approaches, such as defect-site functionalization, defect generation, and direct functionalization, are analyzed. Therefore, this study will provide a systematic evaluation of emerging reactions, current limitations, and potential breakthroughs in BNNT modification."
     },
     {
       badge: "004",
@@ -216,7 +218,8 @@ window.SITE_DATA = {
       journal: "Applied Surface Science",
       venueDetail: "682 (2025), 161749",
       note: "",
-      doi: "https://doi.org/10.1016/j.apsusc.2024.161749"
+      doi: "https://doi.org/10.1016/j.apsusc.2024.161749",
+      abstract: "Boron nitride nanotubes (BNNT) possess outstanding properties, but their utilization is limited by poor solubility and processability. Current functionalization methods to address these issues employ overly harsh reaction conditions. A milder functionalization approach is needed to unlock the full potential of BNNT for diverse applications while maintaining their excellent properties. Herein, radicals generated by the decomposition of benzoyl peroxide in presence of alkyl iodides have been used to functionalize inert nature BNNT. Confirmation of successful covalent functionalization is established using infrared spectroscopy (IR), thermal gravimetric analysis (TGA), X-ray photoelectron spectroscopy (XPS), scanning electron microscope (SEM), and transmission electron microscopy (TEM). UV–Vis was used to estimate the excellent dispersion of functionalized BNNT in comparison with pristine BNNT in the two most common solvents for polymer dissolution tetrahydrofuran (THF), and dimethylformamide (DMF). This gentle functionalization process maintains the exceptional characteristics of BNNT, while simultaneously enabling their broad application and unlocking numerous novel and promising avenues for materials innovation."
     },
     {
       badge: "003",
@@ -228,7 +231,8 @@ window.SITE_DATA = {
       journal: "ACS Omega",
       venueDetail: "9 (2024), 31925–31932",
       note: "",
-      doi: "https://doi.org/10.1021/acsomega.4c03606"
+      doi: "https://doi.org/10.1021/acsomega.4c03606",
+      abstract: "To fully tap into the potential of boron nitride nanotubes (BNNTs), addressing their inherent insolubility was imperative. In this study, a water-soluble polymer, poly(acrylic acid) (PAA), was employed as a surface-active reagent, using an accessible and scalable approach. The physical properties and structure of PAA-BNNT were meticulously confirmed through valuable characterization techniques, encompassing X-ray diffraction, scanning electron microscopy, Fourier-transform infrared, X-ray photoelectron spectroscopy, and thermogravimetric analysis. PAA-BNNT exhibited remarkable dispersion in water and demonstrated compatibility with the poly(vinyl alcohol) (PVA) matrix. When incorporating 30 wt % of PAA-BNNT (about 24.75 wt % net BNNT) into the PVA matrix, the thermal conductivity surged by over 21.7 times compared to pure PVA due to the uniform dispersion of high-concentration PAA-BNNT in the polymer matrix."
     },
     {
       badge: "002",
@@ -240,7 +244,8 @@ window.SITE_DATA = {
       journal: "Nanoscale Advances",
       venueDetail: "6 (2024), 3904–3910",
       note: "",
-      doi: "https://doi.org/10.1039/D4NA00458B"
+      doi: "https://doi.org/10.1039/D4NA00458B",
+      abstract: "A broad range of functionalized boron nitride nanotubes has been synthesized using a facile method based on the coupling reaction between BNNT and arenediazonium tetrafluoroborate derivatives. The formation of covalent bonds between nanotubes and organic moieties results in homogeneous dispersions in organic solvents, such as N,N′-dimethylformamide, acetone, isopropanol, and tetrahydrofuran. Digital images demonstrated improved and stabilized dispersions lasting for several days, while TEM analysis indicated no breakdown of nanotubes due to the mild reaction conditions employed. The functionalization process was further confirmed through additional characterization, employing FTIR, XPS, and TGA. Surface-functionalized materials exhibited a significant weight percentage of functionality, reaching up to 21.8% according to TGA."
     },
     {
       badge: "001",
@@ -252,7 +257,8 @@ window.SITE_DATA = {
       journal: "ACS Sustainable Chemistry & Engineering",
       venueDetail: "9 (2021)",
       note: "",
-      doi: "https://doi.org/10.1021/acssuschemeng.1c01786"
+      doi: "https://doi.org/10.1021/acssuschemeng.1c01786",
+      abstract: "In this study, we investigate the mechanochemical activation of acyl azide for direct C−H amidation with excellent C−N bond selectivity, fast rate, enhanced reactivity, solvent-free condition, and broad scope. Thermally unstable acyl azide, prone to Curtius rearrangement, was found to be controllable under mechanochemical ball milling conditions. Investigation of the mechanochemical process window of acyl azide led us to define highly selective Cp*Ir(III)-catalyzed acyl azide activation to acyl nitrene species and direct C−H amidation protocol. In addition to the expected merits of mechanochemistry, the newly developed high-speed ball milling method allows for carbamoyl azide utilization, which showed a limited scope under thermal solution conditions, registering to a list of mechanochemically preferred reactions."
     },
 
     // --- Under Review / In Revision ---
