@@ -220,8 +220,18 @@
               html += '<span class="bib-note">&middot; ' + pub.note + "</span>";
             }
             html += "</div>";
-            if (pub.doi) {
-              html += '<div class="bib-links"><a class="bib-btn" href="' + pub.doi + '" target="_blank" rel="noopener">DOI</a></div>';
+            if (pub.doi || pub.abstract) {
+              html += '<div class="bib-links">';
+              if (pub.doi) {
+                html += '<a class="bib-btn" href="' + pub.doi + '" target="_blank" rel="noopener">DOI</a>';
+              }
+              if (pub.abstract) {
+                html += '<button class="bib-btn" type="button" aria-expanded="false" aria-controls="abstract-' + pub.badge + '">Abstract</button>';
+              }
+              html += '</div>';
+            }
+            if (pub.abstract) {
+              html += '<div class="bib-hidden" id="abstract-' + pub.badge + '">' + pub.abstract + '</div>';
             }
             html += "</div></li>";
           });
@@ -279,6 +289,13 @@
       }
 
       root.innerHTML = html;
+      root.querySelectorAll("button[aria-controls]").forEach(function (button) {
+        button.addEventListener("click", function () {
+          const panel = document.getElementById(button.getAttribute("aria-controls"));
+          const expanded = panel.classList.toggle("open");
+          button.setAttribute("aria-expanded", String(expanded));
+        });
+      });
 
     }
 
