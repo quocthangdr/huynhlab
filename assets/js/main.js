@@ -283,6 +283,9 @@
           html += '<div class="bib-body">';
           html += '<div class="bib-title">' + pr.title + "</div>";
           html += '<div class="bib-periodical">' + pr.venue + ' &middot; <span class="bib-note">' + pr.type + " (" + pr.year + ")</span></div>";
+          if (pr.url) {
+            html += '<div class="bib-links"><a class="bib-btn" href="' + pr.url.replace(/&/g, "&amp;") + '" target="_blank" rel="noopener">' + pr.linkLabel + '</a></div>';
+          }
           html += "</div></li>";
         });
         html += "</ol>";
