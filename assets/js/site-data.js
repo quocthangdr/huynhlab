@@ -39,7 +39,7 @@ window.SITE_DATA = {
     },
     {
       date: "Oct, 2026",
-      html: 'Paper <em>"Coordination-Regulated Fluorescence Turn-On Zn2+ Sensing by a Salen-Pyrene Functional Copolymer"</em> accepted by the <em>Journal of Photochemistry and Photobiology A: Chemistry</em>, and book chapter on polystyrene functionalization accepted.'
+      html: 'Book chapter on polystyrene functionalization accepted.'
     },
     {
       date: "Aug, 2026",
@@ -105,7 +105,7 @@ window.SITE_DATA = {
   publications: [
     // --- Published & Accepted ---
     {
-      badge: "012",
+      badge: "011",
       year: "2027",
       category: "published",
       stage: "Postdoc",
@@ -118,7 +118,7 @@ window.SITE_DATA = {
       abstract: "Nickel hydroxide (Ni(OH)2) is a promising battery-type supercapacitor (SC) electrode with high theoretical capacitance. However, its poor electrical conductivity, limited electroactive sites, severe volume variation, and capacitance decay impede practical implementation. Although various composite/heterostructure strategies have been explored to unlock its full potential, they primarily target macroscopic morphological tuning or conductive-phase addition, leaving the intrinsic thermodynamic barrier of faradaic reactions largely unresolved. To address these challenges, we report a binder-free hydrothermal strategy to construct hierarchical Ni(OH)2–Ni3S2 heterostructures on nickel foam (NF). The key distinction of our design lies in synergistic heterointerface engineering, achieving intimate crystal-lattice integration and strong electronic coupling between interlocked Ni(OH)2 nanosheets and Ni3S2 nanoparticle-assembled microclusters. Crucially, this interfacial synergy induces pronounced charge redistribution, establishing a built-in electron highway that fundamentally lowers the thermodynamic reaction barrier, evidenced by a significantly low apparent activation energy (Ea = 18.13 kJ mol−1). Combined with the hierarchical porous 3D architecture facilitating rapid ion diffusion, this accelerated charge transfer overcomes the sluggish kinetics of battery-type materials. Consequently, the optimized electrode delivers a substantial specific capacitance of 1300 F g−1 (1 A/g) even at a high mass loading. Furthermore, the assembled quasi-solid-state asymmetric SC (QSS-ASC, Ni(OH)2–Ni3S2@NF||AC@NF) retains accelerated kinetics, reaching a competitive energy density of 45.3 Wh kg−1 at a power density of 800 W kg−1, with 81.7% capacitance retention and ~ 100% Coulombic efficiency after 7500 cycles at 8 A/g. Two serially connected QSS-ASCs also successfully power commercial LEDs and an electric motor for extended durations. Overall, this heterointerface-engineered electrode holds great promise for next-generation energy-storage systems."
     },
     {
-      badge: "011",
+      badge: "010",
       year: "2027",
       category: "published",
       stage: "Postdoc",
@@ -129,19 +129,6 @@ window.SITE_DATA = {
       note: "",
       doi: "https://doi.org/10.1016/j.jcis.2026.141858",
       abstract: "Precise integration of metal nanoparticles with chemically inert nanomaterials remains a central challenge in hybrid nanostructure synthesis, as the lack of interfacial reactivity fundamentally limits surface-directed nucleation. In particular, boron nitride nanotubes (BNNTs)—despite their exceptional thermal stability and chemical robustness—exhibit weak interactions with metal precursors, which typically results in uncontrolled homogeneous nucleation in the bulk solution rather than selective growth on the nanotube surface. Here, we demonstrate a highly effective ionic amphiphile-directed nucleation strategy to achieve high-density, uniform growth of platinum (Pt) nanoparticles on BNNTs without destructive covalent functionalization. The introduction of an anionic amphiphile, sodium dodecyl sulfate (SDS), into a polyol reduction system fundamentally reprograms the liquid–solid interface. We elucidate a pivotal dual mechanism: the hydrophobic surfactant tails adsorb onto the BNNT surface to drive localized precursor accumulation via enhanced wetting, while the charged headgroups modulate the interfacial ionic environment. This synergistic modulation lowers the thermodynamic barrier for heterogeneous nucleation and effectively suppresses bulk homogeneous nucleation. Consequently, this strategy yields highly crystalline Pt nanoparticles with narrow size distributions and systematically tunable metal loading up to ~47 wt%. Ultimately, this work establishes a versatile design principle for functionalizing chemically inert surfaces, offering a robust pathway for constructing advanced metal–hybrid architectures where conventional deposition strategies fail."
-    },
-    {
-      badge: "010",
-      year: "2026",
-      category: "published",
-      stage: "Postdoc",
-      title: "Coordination-Regulated Fluorescence Turn-On Zn2+ Sensing by a Salen-Pyrene Functional Copolymer",
-      authors: ["Thang Quoc Huynh*"],
-      journal: "Journal of Photochemistry and Photobiology A: Chemistry",
-      venueDetail: "Article 117777 (Accepted)",
-      note: "Accepted",
-      doi: "https://doi.org/10.1016/j.jphotochem.2026.117777",
-      abstract: "A salen-pyrene functional copolymer was synthesized and evaluated as a fluorescence turn-on probe for Zn²⁺ detection. The copolymer was prepared by free-radical copolymerization of a salen-pyrene-containing vinyl monomer with methyl acrylate, providing a processable macromolecular scaffold bearing pendant coordinationactive fluorophores. Structural characterization by ¹H NMR spectroscopy, gel permeation chromatography, UVvis absorption spectroscopy, FTIR spectroscopy, and thermal analysis was consistent with the formation of the copolymer and retention of the salen-type binding motif. In THF/H₂O (9:1, v/v), the copolymer showed a pronounced fluorescence enhancement toward Zn²⁺ compared with the other metal ions examined. Fluorescence titration and Job-plot analysis supported a 1:1 Zn²⁺/salen binding model, and nonlinear fitting using a 1:1 binding equation gave an apparent association constant of Kₐ = 5.0 × 10⁶ × M⁻¹ (Kᴅ = 0.20 μM; logK = 6.70) under the tested conditions. The probe exhibited a rapid response within approximately 20 s and a detection limit of 57.66 nM, corresponding to 3.77 ppb Zn²⁺. The fluorescence response was most stable in the pH 6–9 range and could be modulated by EDTA, supporting a reversible coordination-regulated turn-on mechanism. These results identify salen-containing fluorescent copolymers as a useful molecular design platform for Zn²⁺ detection, while broader real-sample validation and long-term operational studies are necessary for practical sensing applications."
     },
     {
       badge: "009",
@@ -262,6 +249,19 @@ window.SITE_DATA = {
     },
 
     // --- Under Review / In Revision ---
+    {
+      badge: "UR4",
+      year: "Under Review",
+      category: "under-review",
+      stage: "Postdoc",
+      title: "Coordination-Regulated Fluorescence Turn-On Zn2+ Sensing by a Salen-Pyrene Functional Copolymer",
+      authors: ["Thang Quoc Huynh*"],
+      journal: "Journal of Photochemistry and Photobiology A: Chemistry",
+      venueDetail: "(Withdrawn)",
+      note: "Withdrawn",
+      doi: "",
+      abstract: "A salen-pyrene functional copolymer was synthesized and evaluated as a fluorescence turn-on probe for Zn²⁺ detection. The copolymer was prepared by free-radical copolymerization of a salen-pyrene-containing vinyl monomer with methyl acrylate, providing a processable macromolecular scaffold bearing pendant coordinationactive fluorophores. Structural characterization by ¹H NMR spectroscopy, gel permeation chromatography, UVvis absorption spectroscopy, FTIR spectroscopy, and thermal analysis was consistent with the formation of the copolymer and retention of the salen-type binding motif. In THF/H₂O (9:1, v/v), the copolymer showed a pronounced fluorescence enhancement toward Zn²⁺ compared with the other metal ions examined. Fluorescence titration and Job-plot analysis supported a 1:1 Zn²⁺/salen binding model, and nonlinear fitting using a 1:1 binding equation gave an apparent association constant of Kₐ = 5.0 × 10⁶ × M⁻¹ (Kᴅ = 0.20 μM; logK = 6.70) under the tested conditions. The probe exhibited a rapid response within approximately 20 s and a detection limit of 57.66 nM, corresponding to 3.77 ppb Zn²⁺. The fluorescence response was most stable in the pH 6–9 range and could be modulated by EDTA, supporting a reversible coordination-regulated turn-on mechanism. These results identify salen-containing fluorescent copolymers as a useful molecular design platform for Zn²⁺ detection, while broader real-sample validation and long-term operational studies are necessary for practical sensing applications."
+    },
     {
       badge: "UR3",
       year: "Under Review",
