@@ -257,8 +257,8 @@ window.SITE_DATA = {
       title: "Coordination-Regulated Fluorescence Turn-On Zn2+ Sensing by a Salen-Pyrene Functional Copolymer",
       authors: ["Thang Quoc Huynh*"],
       journal: "Journal of Photochemistry and Photobiology A: Chemistry",
-      venueDetail: "(Withdrawn)",
-      note: "Withdrawn",
+      venueDetail: "Under review",
+      note: "Under review",
       doi: "",
       abstract: "A salen-pyrene functional copolymer was synthesized and evaluated as a fluorescence turn-on probe for Zn²⁺ detection. The copolymer was prepared by free-radical copolymerization of a salen-pyrene-containing vinyl monomer with methyl acrylate, providing a processable macromolecular scaffold bearing pendant coordinationactive fluorophores. Structural characterization by ¹H NMR spectroscopy, gel permeation chromatography, UVvis absorption spectroscopy, FTIR spectroscopy, and thermal analysis was consistent with the formation of the copolymer and retention of the salen-type binding motif. In THF/H₂O (9:1, v/v), the copolymer showed a pronounced fluorescence enhancement toward Zn²⁺ compared with the other metal ions examined. Fluorescence titration and Job-plot analysis supported a 1:1 Zn²⁺/salen binding model, and nonlinear fitting using a 1:1 binding equation gave an apparent association constant of Kₐ = 5.0 × 10⁶ × M⁻¹ (Kᴅ = 0.20 μM; logK = 6.70) under the tested conditions. The probe exhibited a rapid response within approximately 20 s and a detection limit of 57.66 nM, corresponding to 3.77 ppb Zn²⁺. The fluorescence response was most stable in the pH 6–9 range and could be modulated by EDTA, supporting a reversible coordination-regulated turn-on mechanism. These results identify salen-containing fluorescent copolymers as a useful molecular design platform for Zn²⁺ detection, while broader real-sample validation and long-term operational studies are necessary for practical sensing applications."
     },
